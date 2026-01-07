@@ -1,8 +1,8 @@
  Hi there 👋
 
-I’m Qhamisa!, a Junior Software Developer based in the Eastern Cape who loves turning ideas into apps that actually help people. Whether it’s building solutions for pet care, tutoring, or just experimenting with tech, I’m all about creating things that matter.
+I’m Qhamisa!, a Junior full-stack mobile Developer (React Focus) based in the Eastern Cape, South Africa, who loves turning ideas into apps that actually help people. Whether it’s building solutions for pet care, tutoring, or just experimenting with tech, I’m all about creating applications that matter.
 
-I am currently working On PawSOS, an app making pet care smarter and easier in areas with no access for animal care.
+I am currently working On PawSOS, a real-time emergency response system for animals that manages multi-role authentication and preserves historical rescue data through a custom-built anonymization engine for areas with no access to animal care.
 
 My tech stack includes HTML, CSS, JavaScript, React for frontend whilst backend includes Node.js, Express.js, Firebase. for tools I use Git, GitHub, VS Code, Postman.
 
