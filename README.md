@@ -4,7 +4,7 @@ I’m Qhamisa!, a Junior Software Developer based in the Eastern Cape who loves 
 
 I am currently working On PawSOS, an app making pet care smarter and easier in areas with no access for animal care.
 
-My tech stack includes HTML, CSS, JavaScript, React, Figma for frontend whilst backend includes Node.js, Express.js, MongoDB. for tools I use Git, GitHub, VS Code, Postman.
+My tech stack includes HTML, CSS, JavaScript, React for frontend whilst backend includes Node.js, Express.js, Firebase. for tools I use Git, GitHub, VS Code, Postman.
 
 Fun Facts About Me:
 I build apps inspired by my daily life: from tutoring systems to pet care solutions
