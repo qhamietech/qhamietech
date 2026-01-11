@@ -7,7 +7,7 @@ I am currently working On PawSOS, a real-time emergency response system for anim
 My tech stack includes HTML, CSS, JavaScript, React for frontend whilst backend includes Node.js, Express.js, Firebase. for tools I use Git, GitHub, VS Code, Postman.
 
 Fun Facts About Me:
-I build apps inspired by my daily life: from tutoring systems to pet care solutions
+I build apps inspired by my daily life and everything that happens in my community: from tutoring systems to pet care solutions
 I love turning messy ideas into clean, working code—it’s like digital magic ✨
 
 📫 Let’s Connect
